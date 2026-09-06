@@ -309,7 +309,6 @@ button:disabled {
 .primary-tabs {
   display: inline-flex;
   gap: 4px;
-  margin-bottom: 38px;
   padding: 4px;
   background: #ecece8;
   border: 1px solid #e1e1dc;
